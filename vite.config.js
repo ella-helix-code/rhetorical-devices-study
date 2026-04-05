@@ -5,3 +5,4 @@ import react from '@vitejs/plugin-react'
 export default {
   default: "/rhetorical-devices-study/",
 };
+
